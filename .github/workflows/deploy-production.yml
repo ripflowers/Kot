@@ -20,6 +20,7 @@ env:
   DEPLOY_HOST: 31.220.108.62
   DEPLOY_USER: root
   DEPLOY_DOMAIN: kot.ningxx.com
+  DEPLOY_WEB_ROOT: /www/wwwroot/kot.ningxx.com
 
 jobs:
   build-and-deploy:
@@ -123,4 +124,4 @@ jobs:
         run: |
           set -Eeuo pipefail
           sshpass -e ssh -o BatchMode=no "${DEPLOY_USER}@${DEPLOY_HOST}" \
-            "DEPLOY_DOMAIN='${DEPLOY_DOMAIN}' bash /tmp/remote-deploy.sh '/tmp/${RELEASE_NAME}' '${GITHUB_SHA}'"
+            "DEPLOY_DOMAIN='${DEPLOY_DOMAIN}' WEB_ROOT='${DEPLOY_WEB_ROOT}' bash /tmp/remote-deploy.sh '/tmp/${RELEASE_NAME}' '${GITHUB_SHA}'"
