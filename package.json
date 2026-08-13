@@ -1,0 +1,30 @@
+{
+  "name": "personal-calorie-pwa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local-first personal calorie management PWA (MVP v1.0)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "vue-tsc --noEmit",
+    "smoke": "node smoke-test.mjs"
+  },
+  "dependencies": {
+    "dexie": "^4.0.10",
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "puppeteer-core": "^23.11.1",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.7",
+    "vite-plugin-pwa": "^0.21.2",
+    "vitest": "^2.1.8",
+    "vue-tsc": "^2.2.0"
+  }
+}
